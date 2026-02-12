@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: Arial, sans-serif;
+  
+    background-image: url("background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: #f6ecec;
+  
+    position: relative;   /* ✅ makes body the movement boundary */
+    overflow: hidden;     /* prevents scroll jump on mobile */
+  }
+  
+
+.card{
+  width: min(420px, 92vw);
+  padding: 28px 22px 34px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.88);
+  backdrop-filter: blur(6px);
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.title{
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #2b2b2b;
+}
+
+.ours{
+  width: 180px;
+  max-width: 60%;
+  display: block;
+  margin: 0 auto 22px;
+}
+
+.buttons{
+  position: relative; /* boundary for No button */
+  height: 70px;
+}
+
+.btn{
+  padding: 10px 22px;
+  border-radius: 12px;
+  border: 0;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+.yes{
+  position: absolute;
+  left:25%;
+  bottom: 0;
+  background: #ff6b9a;
+  color: white;
+}
+
+.no{
+    position: fixed;
+    left: 55%;
+    top: 86%;
+    z-index: 999;
+    background: black;
+    color: white;
+  }
+  
+  
